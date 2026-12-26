@@ -1,0 +1,25 @@
+<!-- modus 0.1 -->
+
+- @never Plain.
+- @fact Combined.
+  - source: source.txt
+  - watch: source.txt
+  - pin: 000000000000
+  - as_of: 2026-01-01
+  - recheck: 1d
+- @guess Missing pin.
+  - watch: z-missing, a-missing, source.txt
+- @guess Missing files.
+  - watch: nowhere
+  - pin: 000000000000
+- @guess Invalid tracking.
+  - watch: /outside
+  - pin: BAD
+  - as_of: bad
+  - recheck: 5d
+- @guess Yet due later.
+  - as_of: 2026-11-24
+  - recheck: 30d
+- @guess Pinned and unchanged.
+  - watch: source.txt
+  - pin: 2aa1fde2400d

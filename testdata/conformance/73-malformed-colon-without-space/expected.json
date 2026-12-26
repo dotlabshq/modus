@@ -1,0 +1,28 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 14,
+      "type": "never",
+      "text": "Valid statement.",
+      "fields": {}
+    },
+    {
+      "line": 15,
+      "type": "fact",
+      "text": "Valid fact.",
+      "fields": {"source": "Example"}
+    }
+  ],
+  "diagnostics": [
+    {"line": 3, "code": "E001"},
+    {"line": 4, "code": "E001"},
+    {"line": 5, "code": "E001"},
+    {"line": 6, "code": "E001"},
+    {"line": 7, "code": "E001"},
+    {"line": 8, "code": "E001"},
+    {"line": 9, "code": "E001"},
+    {"line": 10, "code": "E001"},
+    {"line": 12, "code": "W002"}
+  ]
+}

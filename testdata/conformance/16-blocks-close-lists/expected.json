@@ -1,0 +1,35 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "fact",
+      "text": "Heading closes the list.",
+      "fields": {}
+    },
+    {
+      "line": 7,
+      "type": "fact",
+      "text": "Blank line then unindented text closes the list.",
+      "fields": {}
+    },
+    {
+      "line": 13,
+      "type": "fact",
+      "text": "Fields may follow a blank line.",
+      "fields": {
+        "source": "loose.md"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 3,
+      "code": "W001"
+    },
+    {
+      "line": 7,
+      "code": "W001"
+    }
+  ]
+}

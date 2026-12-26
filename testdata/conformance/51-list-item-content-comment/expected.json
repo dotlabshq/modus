@@ -1,0 +1,17 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 4,
+      "type": "guess",
+      "text": "Not a comment region. -->",
+      "fields": {}
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 3,
+      "code": "W007"
+    }
+  ]
+}

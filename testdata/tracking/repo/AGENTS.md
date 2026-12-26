@@ -1,0 +1,40 @@
+<!-- modus 0.1 -->
+
+- @fact Pinned and unchanged.
+  - source: src/a.txt
+  - watch: src/a.txt
+  - pin: bd4c59394872
+- @fact Pinned to all of src.
+  - source: src
+  - watch: `src/**`
+  - pin: 453202a15192
+- @fact Pin is stale.
+  - source: src/b.txt
+  - watch: src/b.txt
+  - pin: 000000000000
+- @fact No pin yet.
+  - source: docs
+  - watch: docs/
+- @fact Matches nothing.
+  - source: none
+  - watch: missing/**, src/*.go
+  - pin: 000000000000
+- @fact Full-length pin and a self-match.
+  - source: everything
+  - watch: **/*.txt, AGENTS.md
+  - pin: 8e0c6e4286b3dc576ce16b91949ae92f7cd71767409f1d0ba98e2ebc292ec975
+- @fact Calendar only, overdue.
+  - source: vendor site
+  - as_of: 2026-07-01
+  - recheck: 90d
+- @fact Calendar only, scheduled.
+  - source: vendor site
+  - as_of: 2026-11-10
+  - recheck: 30d
+- @fact Changed and overdue.
+  - source: src/sub/c.txt
+  - watch: src/sub/?.txt
+  - pin: 111111111111
+  - as_of: 2026-01-01
+  - recheck: 7d
+- @never Untracked.

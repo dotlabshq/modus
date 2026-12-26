@@ -1,0 +1,20 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {}
+    },
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "B.",
+      "fields": {
+        "because": "field at indent 4"
+      }
+    }
+  ],
+  "diagnostics": []
+}

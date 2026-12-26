@@ -1,0 +1,29 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 7,
+      "type": "never",
+      "text": "continued on the next line.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 3,
+      "code": "E001"
+    },
+    {
+      "line": 4,
+      "code": "E001"
+    },
+    {
+      "line": 5,
+      "code": "E001"
+    },
+    {
+      "line": 6,
+      "code": "E002"
+    }
+  ]
+}

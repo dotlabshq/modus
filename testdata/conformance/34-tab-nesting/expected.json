@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 4,
+      "type": "guess",
+      "text": "Tab nested.",
+      "fields": {
+        "because": "tab field"
+      }
+    }
+  ],
+  "diagnostics": []
+}

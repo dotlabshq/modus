@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "Dots end the front matter.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

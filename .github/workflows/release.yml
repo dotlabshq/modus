@@ -1,0 +1,67 @@
+name: release
+
+# Pushing a tag such as v0.1.0 publishes a release with the binaries, their
+# checksums and the install scripts.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - run: go vet ./...
+      - run: go test ./...
+
+  release:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Build
+        run: make dist
+      - name: Check that the tag is the version of the tool
+        run: test "$(dist/modus_linux_amd64 version | cut -d' ' -f2)" = "${GITHUB_REF_NAME#v}"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "modus $GITHUB_REF_NAME" --generate-notes
+
+  # Install the published release the way the README says.
+  install:
+    needs: release
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      RELEASE: https://github.com/${{ github.repository }}/releases/download/${{ github.ref_name }}
+      MODUS_VERSION: ${{ github.ref_name }}
+    steps:
+      - if: runner.os != 'Windows'
+        run: |
+          curl -fsSL "$RELEASE/install.sh" | sh
+          "$HOME/.local/bin/modus" version
+      - if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          irm "$env:RELEASE/install.ps1" | iex
+          & "$env:LOCALAPPDATA\Programs\modus\modus.exe" version

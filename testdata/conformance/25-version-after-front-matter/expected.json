@@ -1,0 +1,10 @@
+{
+  "opted_in": true,
+  "statements": [],
+  "diagnostics": [
+    {
+      "line": 5,
+      "code": "E011"
+    }
+  ]
+}

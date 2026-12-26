@@ -1,0 +1,29 @@
+{
+  "today": "2026-11-24",
+  "digests": {
+    "src/a.txt": "bd4c59394872fb77fa71b7feb1cbc5008b3787549893f6c47a240e95ebbbdf88",
+    "src/b.txt": "bc373aa40d0a6ef0a385f9333a447059e4e46ddd962f0beb89582e053bd62d14",
+    "src/sub/c.txt": "7bd37a53a215af91a1dc93169bff9284f5a3b468f256ab25386121d8e0c62e32",
+    "docs/readme.txt": "cbe2120cf22f07ce6d176f8086349238dd2b5af20350b95e8c3084270a65e3ce",
+    "src/a.txt src/b.txt src/sub/c.txt": "453202a151923f673f15207d5839a1a686e5009e96c70c1189aad04c4e46eef9",
+    "docs/readme.txt src/a.txt src/b.txt src/sub/c.txt": "8e0c6e4286b3dc576ce16b91949ae92f7cd71767409f1d0ba98e2ebc292ec975"
+  },
+  "statements": [
+    {"line": 3,  "states": ["unchanged"], "matched": 1, "digest": "bd4c59394872fb77fa71b7feb1cbc5008b3787549893f6c47a240e95ebbbdf88"},
+    {"line": 7,  "states": ["unchanged"], "matched": 3, "digest": "453202a151923f673f15207d5839a1a686e5009e96c70c1189aad04c4e46eef9"},
+    {"line": 11, "states": ["changed"], "matched": 1, "digest": "bc373aa40d0a6ef0a385f9333a447059e4e46ddd962f0beb89582e053bd62d14"},
+    {"line": 15, "states": ["indeterminate"], "matched": 1, "digest": "cbe2120cf22f07ce6d176f8086349238dd2b5af20350b95e8c3084270a65e3ce"},
+    {"line": 18, "states": ["indeterminate"], "matched": 0, "digest": ""},
+    {"line": 22, "states": ["unchanged"], "matched": 4, "digest": "8e0c6e4286b3dc576ce16b91949ae92f7cd71767409f1d0ba98e2ebc292ec975"},
+    {"line": 26, "states": ["overdue"], "matched": 0, "digest": "", "due": "2026-09-29"},
+    {"line": 30, "states": ["scheduled"], "matched": 0, "digest": "", "due": "2026-12-10"},
+    {"line": 34, "states": ["changed", "overdue"], "matched": 1, "digest": "7bd37a53a215af91a1dc93169bff9284f5a3b468f256ab25386121d8e0c62e32", "due": "2026-01-08"},
+    {"line": 40, "states": ["untracked"], "matched": 0, "digest": ""}
+  ],
+  "diagnostics": [
+    {"line": 17, "code": "W005"},
+    {"line": 20, "code": "W004"},
+    {"line": 20, "code": "W004"},
+    {"line": 24, "code": "W004"}
+  ]
+}

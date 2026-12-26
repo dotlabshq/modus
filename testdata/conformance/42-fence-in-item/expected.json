@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Fence inside the item.",
+      "fields": {
+        "because": "after the fence"
+      }
+    }
+  ],
+  "diagnostics": []
+}

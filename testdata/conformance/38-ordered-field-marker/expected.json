@@ -1,0 +1,15 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Ordered field.",
+      "fields": {
+        "because": "numbered",
+        "by": "paren"
+      }
+    }
+  ],
+  "diagnostics": []
+}

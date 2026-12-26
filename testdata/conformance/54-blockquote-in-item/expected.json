@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {
+        "because": "kept"
+      }
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Tabs in the opt-in line.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

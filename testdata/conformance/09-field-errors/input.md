@@ -1,0 +1,23 @@
+<!-- modus 0.1 -->
+
+- @guess Interval without a start date.
+  - recheck: 30d
+- @guess Free-text interval.
+  - as_of: 2026-11-24
+  - recheck: every release
+- @guess Bad date.
+  - as_of: 24.11.2026
+- @guess Duplicate field.
+  - because: one
+  - because: two
+- @guess Pin without watch.
+  - pin: 0123456789ab
+- @guess Bad pin.
+  - watch: src/**
+  - pin: XYZ
+- @guess Bad patterns.
+  - watch: /abs/path, ../up, a\b
+- @guess Empty value.
+  - because:
+- @guess Impossible date.
+  - as_of: 2026-02-30

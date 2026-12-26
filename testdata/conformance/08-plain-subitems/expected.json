@@ -1,0 +1,23 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "fact",
+      "text": "All services use NATS.",
+      "fields": {
+        "source": "./architecture.md"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 7,
+      "code": "W003"
+    },
+    {
+      "line": 9,
+      "code": "W006"
+    }
+  ]
+}

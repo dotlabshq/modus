@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 8,
+      "type": "guess",
+      "text": "After.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 6,
+      "type": "guess",
+      "text": "Visible.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,20 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "decided",
+      "text": "PostgreSQL is the primary database. SQLite may be used for local development.",
+      "fields": {
+        "because": "Strong consistency and operational maturity."
+      }
+    },
+    {
+      "line": 10,
+      "type": "must",
+      "text": "Lazy continuation is still the same paragraph.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 4,
+      "type": "guess",
+      "text": "Line 3 is not a fence.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

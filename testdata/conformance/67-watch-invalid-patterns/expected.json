@@ -1,0 +1,51 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {
+        "watch": "a,,b"
+      }
+    },
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "B.",
+      "fields": {
+        "watch": "a/../b"
+      }
+    },
+    {
+      "line": 7,
+      "type": "guess",
+      "text": "C.",
+      "fields": {
+        "watch": "./"
+      }
+    },
+    {
+      "line": 9,
+      "type": "guess",
+      "text": "D.",
+      "fields": {
+        "watch": "..foo, `src/**`, ./x"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 4,
+      "code": "E010"
+    },
+    {
+      "line": 6,
+      "code": "E010"
+    },
+    {
+      "line": 8,
+      "code": "E010"
+    }
+  ]
+}

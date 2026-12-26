@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Five spaces after the marker.",
+      "fields": {
+        "because": "content column is 2"
+      }
+    }
+  ],
+  "diagnostics": []
+}

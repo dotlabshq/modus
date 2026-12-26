@@ -1,0 +1,3 @@
+# Never convert line endings. A pin covers the bytes of a file, and some
+# fixtures contain CRLF on purpose.
+* -text

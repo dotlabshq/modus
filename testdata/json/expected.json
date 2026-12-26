@@ -1,0 +1,25 @@
+{
+  "modus": "0.1",
+  "today": "2026-11-24",
+  "documents": ["a.md", "b.md"],
+  "statements": [
+    {"file": "a.md", "line": 3, "type": "never", "text": "Plain.", "fields": {}, "tracking": {"states": ["untracked"]}},
+    {"file": "a.md", "line": 4, "type": "fact", "text": "Combined.", "fields": {"source": "source.txt", "watch": "source.txt", "pin": "000000000000", "as_of": "2026-01-01", "recheck": "1d"}, "tracking": {"states": ["changed", "overdue"], "pin": "000000000000", "digest": "2aa1fde2400d65b35d26460cb6f5bac0f47bf07d01d76653ed65a519a414fe06", "matched": 1, "due": "2026-01-02"}},
+    {"file": "a.md", "line": 10, "type": "guess", "text": "Missing pin.", "fields": {"watch": "z-missing, a-missing, source.txt"}, "tracking": {"states": ["indeterminate"], "digest": "2aa1fde2400d65b35d26460cb6f5bac0f47bf07d01d76653ed65a519a414fe06", "matched": 1, "reason": "no pin recorded; run: modus confirm a.md:10"}},
+    {"file": "a.md", "line": 12, "type": "guess", "text": "Missing files.", "fields": {"watch": "nowhere", "pin": "000000000000"}, "tracking": {"states": ["indeterminate"], "pin": "000000000000", "reason": "watch matches no files"}},
+    {"file": "a.md", "line": 15, "type": "guess", "text": "Invalid tracking.", "fields": {"watch": "/outside", "pin": "BAD", "as_of": "bad", "recheck": "5d"}, "tracking": {"states": ["indeterminate"], "pin": "BAD", "reason": "watch or pin has errors; run: modus validate; recheck or as_of has errors; run: modus validate"}},
+    {"file": "a.md", "line": 20, "type": "guess", "text": "Yet due later.", "fields": {"as_of": "2026-11-24", "recheck": "30d"}, "tracking": {"states": ["scheduled"], "due": "2026-12-24"}},
+    {"file": "a.md", "line": 23, "type": "guess", "text": "Pinned and unchanged.", "fields": {"watch": "source.txt", "pin": "2aa1fde2400d"}, "tracking": {"states": ["unchanged"], "pin": "2aa1fde2400d", "digest": "2aa1fde2400d65b35d26460cb6f5bac0f47bf07d01d76653ed65a519a414fe06", "matched": 1}},
+    {"file": "b.md", "line": 4, "type": "want", "text": "With a date but no recheck.", "fields": {"as_of": "2026-11-24"}, "tracking": {"states": ["untracked"]}}
+  ],
+  "diagnostics": [
+    {"file": "a.md", "line": 11, "severity": "warning", "code": "W004", "message": "watch pattern \"z-missing\" matches no files"},
+    {"file": "a.md", "line": 11, "severity": "warning", "code": "W004", "message": "watch pattern \"a-missing\" matches no files"},
+    {"file": "a.md", "line": 11, "severity": "warning", "code": "W005", "message": "watch without pin; run: modus confirm a.md:10"},
+    {"file": "a.md", "line": 13, "severity": "warning", "code": "W004", "message": "watch pattern \"nowhere\" matches no files"},
+    {"file": "a.md", "line": 16, "severity": "error", "code": "E010", "message": "invalid watch pattern \"/outside\": patterns are relative to the root and must not start with /"},
+    {"file": "a.md", "line": 17, "severity": "error", "code": "E008", "message": "pin must be 12 to 64 lower-case hex digits; it is written by \"modus confirm\""},
+    {"file": "a.md", "line": 18, "severity": "error", "code": "E005", "message": "as_of must be a date written YYYY-MM-DD, got \"bad\""},
+    {"file": "b.md", "line": 3, "severity": "error", "code": "E001", "message": "malformed annotation @Fact: write @fact (lower case, no colon)"}
+  ]
+}

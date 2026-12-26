@@ -1,0 +1,50 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "fact",
+      "text": "Water boils at 100 C at sea level.",
+      "fields": {
+        "source": "physics textbook"
+      }
+    },
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "The cache hit rate is about 90%.",
+      "fields": {}
+    },
+    {
+      "line": 6,
+      "type": "unknown",
+      "text": "Maximum connection count.",
+      "fields": {}
+    },
+    {
+      "line": 7,
+      "type": "want",
+      "text": "Keep dependencies few.",
+      "fields": {}
+    },
+    {
+      "line": 8,
+      "type": "must",
+      "text": "Run the tests before merging.",
+      "fields": {}
+    },
+    {
+      "line": 9,
+      "type": "never",
+      "text": "Commit credentials.",
+      "fields": {}
+    },
+    {
+      "line": 10,
+      "type": "decided",
+      "text": "Use PostgreSQL.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

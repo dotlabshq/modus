@@ -1,0 +1,51 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {
+        "as_of": "2024-02-29"
+      }
+    },
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "B.",
+      "fields": {
+        "as_of": "2023-02-29"
+      }
+    },
+    {
+      "line": 7,
+      "type": "guess",
+      "text": "C.",
+      "fields": {
+        "as_of": "2026-13-01"
+      }
+    },
+    {
+      "line": 9,
+      "type": "guess",
+      "text": "D.",
+      "fields": {
+        "as_of": "2026-1-01"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 6,
+      "code": "E005"
+    },
+    {
+      "line": 8,
+      "code": "E005"
+    },
+    {
+      "line": 10,
+      "code": "E005"
+    }
+  ]
+}

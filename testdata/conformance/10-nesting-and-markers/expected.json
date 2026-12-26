@@ -1,0 +1,38 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 4,
+      "type": "fact",
+      "text": "A statement in a nested list.",
+      "fields": {
+        "source": "nested.md"
+      }
+    },
+    {
+      "line": 8,
+      "type": "must",
+      "text": "An ordered statement after a blank line.",
+      "fields": {}
+    },
+    {
+      "line": 10,
+      "type": "never",
+      "text": "Star marker.",
+      "fields": {}
+    },
+    {
+      "line": 11,
+      "type": "want",
+      "text": "Plus marker.",
+      "fields": {}
+    },
+    {
+      "line": 12,
+      "type": "decided",
+      "text": "Parenthesis marker.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

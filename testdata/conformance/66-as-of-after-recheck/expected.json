@@ -1,0 +1,15 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {
+        "recheck": "30d",
+        "as_of": "2026-01-01"
+      }
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Text - because: continuation text",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

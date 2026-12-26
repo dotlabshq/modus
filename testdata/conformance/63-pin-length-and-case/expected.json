@@ -1,0 +1,64 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "A.",
+      "fields": {
+        "watch": "a",
+        "pin": "0123456789a"
+      }
+    },
+    {
+      "line": 6,
+      "type": "guess",
+      "text": "B.",
+      "fields": {
+        "watch": "a",
+        "pin": "0123456789ab"
+      }
+    },
+    {
+      "line": 9,
+      "type": "guess",
+      "text": "C.",
+      "fields": {
+        "watch": "a",
+        "pin": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "line": 12,
+      "type": "guess",
+      "text": "D.",
+      "fields": {
+        "watch": "a",
+        "pin": "00000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "line": 15,
+      "type": "guess",
+      "text": "E.",
+      "fields": {
+        "watch": "a",
+        "pin": "0123456789AB"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 5,
+      "code": "E008"
+    },
+    {
+      "line": 14,
+      "code": "E008"
+    },
+    {
+      "line": 17,
+      "code": "E008"
+    }
+  ]
+}

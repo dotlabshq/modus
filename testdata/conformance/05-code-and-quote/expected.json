@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 19,
+      "type": "want",
+      "text": "The only real statement.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

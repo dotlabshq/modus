@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        # Linux tests an old Go version. The others use the one that builds
+        # the release; current macOS refuses some programs built with Go 1.22.
+        include:
+          - { os: ubuntu-latest, go: "1.22" }
+          - { os: macos-latest, go: stable }
+          - { os: windows-latest, go: stable }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ matrix.go }}
+          cache: false
+
+      # On Windows these run in PowerShell 7, so that the test of install.ps1
+      # starts Windows PowerShell from there, as the release workflow does.
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test
+        run: go test ./...
+
+      - name: Build
+        run: go build -o modus ./cmd/modus
+
+      - name: Validate this repository's Modus documents
+        shell: bash
+        run: ./modus validate
+
+      - name: Report statements that need review
+        if: always() && runner.os == 'Linux'
+        run: ./modus stale --format markdown >> "$GITHUB_STEP_SUMMARY"
+
+      # Fails when a watched file changed and the statements that depend on it
+      # were not reviewed with "modus confirm".
+      - name: Fail on statements that need review
+        shell: bash
+        run: ./modus stale --fail

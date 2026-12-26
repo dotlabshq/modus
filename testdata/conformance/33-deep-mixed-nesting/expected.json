@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 5,
+      "type": "must",
+      "text": "Deep statement.",
+      "fields": {
+        "because": "deep field"
+      }
+    }
+  ],
+  "diagnostics": []
+}

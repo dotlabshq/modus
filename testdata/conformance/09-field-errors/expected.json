@@ -1,0 +1,125 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "Interval without a start date.",
+      "fields": {
+        "recheck": "30d"
+      }
+    },
+    {
+      "line": 5,
+      "type": "guess",
+      "text": "Free-text interval.",
+      "fields": {
+        "as_of": "2026-11-24",
+        "recheck": "every release"
+      }
+    },
+    {
+      "line": 8,
+      "type": "guess",
+      "text": "Bad date.",
+      "fields": {
+        "as_of": "24.11.2026"
+      }
+    },
+    {
+      "line": 10,
+      "type": "guess",
+      "text": "Duplicate field.",
+      "fields": {
+        "because": "one"
+      }
+    },
+    {
+      "line": 13,
+      "type": "guess",
+      "text": "Pin without watch.",
+      "fields": {
+        "pin": "0123456789ab"
+      }
+    },
+    {
+      "line": 15,
+      "type": "guess",
+      "text": "Bad pin.",
+      "fields": {
+        "watch": "src/**",
+        "pin": "XYZ"
+      }
+    },
+    {
+      "line": 18,
+      "type": "guess",
+      "text": "Bad patterns.",
+      "fields": {
+        "watch": "/abs/path, ../up, a\\b"
+      }
+    },
+    {
+      "line": 20,
+      "type": "guess",
+      "text": "Empty value.",
+      "fields": {
+        "because": ""
+      }
+    },
+    {
+      "line": 22,
+      "type": "guess",
+      "text": "Impossible date.",
+      "fields": {
+        "as_of": "2026-02-30"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "line": 4,
+      "code": "E007"
+    },
+    {
+      "line": 7,
+      "code": "E006"
+    },
+    {
+      "line": 9,
+      "code": "E005"
+    },
+    {
+      "line": 12,
+      "code": "E003"
+    },
+    {
+      "line": 14,
+      "code": "E009"
+    },
+    {
+      "line": 17,
+      "code": "E008"
+    },
+    {
+      "line": 19,
+      "code": "E010"
+    },
+    {
+      "line": 19,
+      "code": "E010"
+    },
+    {
+      "line": 19,
+      "code": "E010"
+    },
+    {
+      "line": 21,
+      "code": "E004"
+    },
+    {
+      "line": 23,
+      "code": "E005"
+    }
+  ]
+}

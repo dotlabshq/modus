@@ -1,0 +1,12 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "guess",
+      "text": "No spaces around the word.",
+      "fields": {}
+    }
+  ],
+  "diagnostics": []
+}

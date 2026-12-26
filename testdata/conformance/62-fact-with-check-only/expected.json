@@ -1,0 +1,14 @@
+{
+  "opted_in": true,
+  "statements": [
+    {
+      "line": 3,
+      "type": "fact",
+      "text": "A.",
+      "fields": {
+        "check": "run it"
+      }
+    }
+  ],
+  "diagnostics": []
+}

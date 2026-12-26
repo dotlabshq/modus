@@ -1,0 +1,20 @@
+[
+  {"name":"above signed integer range", "as_of":"2026-01-01", "recheck":"99999999999999999999d", "today":"2026-11-24", "state":"indeterminate", "error":"E006"},
+  {"name":"largest signed integer", "as_of":"2026-01-01", "recheck":"9223372036854775807d", "today":"2026-11-24", "state":"indeterminate", "error":"E006"},
+  {"name":"large but parseable", "as_of":"2026-01-01", "recheck":"200000000000000d", "today":"2026-11-24", "state":"indeterminate", "error":"E006"},
+  {"name":"year zero to max date", "as_of":"0000-01-01", "recheck":"3652424d", "today":"9999-12-30", "state":"scheduled", "due":"9999-12-31"},
+  {"name":"year one to max date", "as_of":"0001-01-01", "recheck":"3652058d", "today":"9999-12-31", "state":"overdue", "due":"9999-12-31"},
+  {"name":"one day above representable range", "as_of":"0000-01-01", "recheck":"3652425d", "today":"9999-12-30", "state":"indeterminate", "error":"E006"},
+  {"name":"last possible due date", "as_of":"9999-12-30", "recheck":"1d", "today":"9999-12-30", "state":"scheduled", "due":"9999-12-31"},
+  {"name":"due date equals evaluation date", "as_of":"9999-12-30", "recheck":"1d", "today":"9999-12-31", "state":"overdue", "due":"9999-12-31"},
+  {"name":"one day beyond last date", "as_of":"9999-12-30", "recheck":"2d", "today":"9999-12-30", "state":"indeterminate", "error":"E006"},
+  {"name":"positive interval at last date", "as_of":"9999-12-31", "recheck":"1d", "today":"9999-12-31", "state":"indeterminate", "error":"E006"},
+  {"name":"leap day before due", "as_of":"2024-02-28", "recheck":"1d", "today":"2024-02-28", "state":"scheduled", "due":"2024-02-29"},
+  {"name":"leap day on due", "as_of":"2024-02-28", "recheck":"1d", "today":"2024-02-29", "state":"overdue", "due":"2024-02-29"},
+  {"name":"non-leap February", "as_of":"1900-02-28", "recheck":"1d", "today":"1900-03-02", "state":"overdue", "due":"1900-03-01"},
+  {"name":"leap century", "as_of":"2000-02-28", "recheck":"2d", "today":"2000-02-29", "state":"scheduled", "due":"2000-03-01"},
+  {"name":"year boundary", "as_of":"2025-12-31", "recheck":"1d", "today":"2026-01-02", "state":"overdue", "due":"2026-01-01"},
+  {"name":"missing start date", "recheck":"1d", "today":"2026-01-01", "state":"indeterminate", "error":"E007"},
+  {"name":"invalid start date", "as_of":"2023-02-29", "recheck":"1d", "today":"2026-01-01", "state":"indeterminate", "error":"E005"},
+  {"name":"nonpositive interval", "as_of":"2026-01-01", "recheck":"0d", "today":"2026-01-01", "state":"indeterminate", "error":"E006"}
+]

@@ -1,0 +1,67 @@
+{
+  "today": "2026-11-24",
+  "cases": [
+    {
+      "name": "pin LF EOF tabs",
+      "input": "<!-- modus 0.1 -->\n\n- @guess X.\n\t-\twatch: a.txt\n\t-\tpin:\t000000000000\t  ",
+      "expected": "<!-- modus 0.1 -->\n\n- @guess X.\n\t-\twatch: a.txt\n\t-\tpin:\t1676176df7ca\t  "
+    },
+    {
+      "name": "pin CRLF EOF spaces",
+      "input": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n  - watch: a.txt\r\n  -   pin:   000000000000   ",
+      "expected": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n  - watch: a.txt\r\n  -   pin:   1676176df7ca   "
+    },
+    {
+      "name": "pin LF Unicode whitespace and final newline",
+      "input": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt\n  - pin: \u00a0000000000000\u2003 \t\n",
+      "expected": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt\n  - pin: \u00a01676176df7ca\u2003 \t\n"
+    },
+    {
+      "name": "as_of LF EOF Unicode whitespace",
+      "input": "<!-- modus 0.1 -->\n\n- @guess X.\n  - recheck: 1d\n  - as_of: \u20032026-01-01\u00a0\t",
+      "expected": "<!-- modus 0.1 -->\n\n- @guess X.\n  - recheck: 1d\n  - as_of: \u20032026-11-24\u00a0\t"
+    },
+    {
+      "name": "as_of CRLF EOF tabs",
+      "input": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n\t-\trecheck: 1d\r\n\t-\tas_of:\t2026-01-01   ",
+      "expected": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n\t-\trecheck: 1d\r\n\t-\tas_of:\t2026-11-24   "
+    },
+    {
+      "name": "replace both fields mixed endings",
+      "input": "<!-- modus 0.1 -->\r\n\n- @guess X.\n  - watch: a.txt\r\n  - pin:\t000000000000 \r\n  - as_of:  2026-01-01\t\n  - recheck: 1d\r\n",
+      "expected": "<!-- modus 0.1 -->\r\n\n- @guess X.\n  - watch: a.txt\r\n  - pin:\t1676176df7ca \r\n  - as_of:  2026-11-24\t\n  - recheck: 1d\r\n"
+    },
+    {
+      "name": "insert at LF EOF",
+      "input": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt\t ",
+      "expected": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt\t \n  - pin: 1676176df7ca",
+      "missing": true
+    },
+    {
+      "name": "insert at CRLF EOF",
+      "input": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n\t-\twatch: a.txt  ",
+      "expected": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n\t-\twatch: a.txt  \r\n\t-\tpin: 1676176df7ca",
+      "missing": true
+    },
+    {
+      "name": "insert after terminated LF watch",
+      "input": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt  \n",
+      "expected": "<!-- modus 0.1 -->\n\n- @guess X.\n  - watch: a.txt  \n  - pin: 1676176df7ca\n"
+    },
+    {
+      "name": "insert after terminated CRLF watch",
+      "input": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n  - watch: a.txt\t\r\n",
+      "expected": "<!-- modus 0.1 -->\r\n\r\n- @guess X.\r\n  - watch: a.txt\t\r\n  - pin: 1676176df7ca\r\n"
+    },
+    {
+      "name": "insert after multiline watch at mixed EOF",
+      "input": "<!-- modus 0.1 -->\n\r\n- @guess X.\n  + watch:\r\n    a.txt  ",
+      "expected": "<!-- modus 0.1 -->\n\r\n- @guess X.\n  + watch:\r\n    a.txt  \r\n  + pin: 1676176df7ca"
+    },
+    {
+      "name": "insert before existing field and replace date",
+      "input": "<!-- modus 0.1 -->\r\n\n- @guess X.\n  - watch: a.txt\r\n  - recheck: 1d\n  - as_of:  \t2026-01-01  ",
+      "expected": "<!-- modus 0.1 -->\r\n\n- @guess X.\n  - watch: a.txt\r\n  - pin: 1676176df7ca\r\n  - recheck: 1d\n  - as_of:  \t2026-11-24  "
+    }
+  ]
+}
